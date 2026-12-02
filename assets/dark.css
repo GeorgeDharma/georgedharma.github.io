@@ -1,0 +1,56 @@
+/* Loaded on screen when the visitor or their device chooses dark mode. */
+:root {
+  color-scheme: dark;
+  --paper: #191e22;
+  --ink: #f3eee6;
+  --slate: #bac3c8;
+  --copper: #e4a77e;
+  --light-copper: #efbf9f;
+  --line: #404a52;
+  --surface: #21282e;
+  --panel: #29323a;
+  --control-border: #79858c;
+}
+::selection { background: #e4a77e; color: #211b17; }
+.brand-lockup { filter: brightness(0) invert(94%); }
+.theme-track { background: #303940; border-color: var(--control-border); color: var(--slate); }
+.theme-track::before { background: var(--copper); }
+.theme-sun { color: var(--slate); }
+.theme-moon { color: #211b17; }
+.work-section, .profile-section, .academic-section, .education-section,
+.case-body, .case-next, .download-card, .abstract-section { background: var(--surface); }
+.project-carousel, .research-card, .question-strip, .contact-section, .site-footer {
+  --ink: var(--panel);
+  --paper: #f3eee6;
+}
+.case-copy p, .case-copy ul { color: var(--slate); }
+.case-table thead th { background: var(--line); color: var(--ink); }
+.takeaway { background: var(--panel); }
+.hero-case a, .browse-projects:hover, .inline-link:hover, .research-jump:hover,
+.method-list .num, .abstract-keywords > span { color: var(--copper); }
+.hero-case a:hover { color: var(--ink); }
+.button, .skip { color: #211b17; background: var(--copper); border-color: var(--copper); }
+.button:hover { background: var(--light-copper); }
+.button.secondary, .portfolio-actions .hero-secondary, .group-filter {
+  border-color: var(--control-border);
+}
+.button.secondary:hover, .portfolio-actions .hero-secondary:hover,
+.group-filter:hover { background: var(--panel); border-color: var(--copper); }
+.group-filter[aria-pressed="true"] { background: var(--copper); color: #211b17; }
+.tools-list span, .format-icon { border-color: var(--control-border); }
+.mini-track { background: #505b63; }
+.mini-track.muted i { background: #a1aeb6; }
+.portrait-clip {
+  justify-self: center;
+  width: min(82%, 280px);
+  aspect-ratio: 1;
+  mask-image: none;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #806b5c;
+  background: #e9dfd4;
+}
+.portrait-clip img { width: 245%; left: -125%; top: -28%; filter: brightness(.92) saturate(.88); }
+@media (max-width: 620px) {
+  .portrait-clip { width: 100%; }
+  .portrait-clip img { width: 260%; left: -137%; top: -32%; }
+}
