@@ -8,18 +8,31 @@
 /* The portrait is framed from the approved illustration, keeping the original artwork. */
 .hero-composition {
   display: grid;
-  grid-template-columns: minmax(0, .94fr) minmax(0, 1.14fr);
-  gap: clamp(12px, 2.2vw, 40px);
+  grid-template-columns: minmax(0, 1fr) 34%;
+  grid-template-areas: "heading portrait" "copy portrait";
+  gap: 16px clamp(24px, 4vw, 64px);
   align-items: center;
-  padding: clamp(30px, 4.5vw, 70px) 0 clamp(24px, 3.2vw, 47px);
+  padding: clamp(28px, 3.2vw, 48px) 0 clamp(24px, 2.5vw, 38px);
 }
-.hero-copy { position: relative; z-index: 1; container-type: inline-size; }
+.hero-heading { grid-area: heading; align-self: end; }
+.hero-heading h1 {
+  font-size: clamp(3.5rem, 6.4vw, 5.5rem);
+  line-height: .98;
+  letter-spacing: -.045em;
+  margin: 12px 0 0;
+}
+.hero-copy { grid-area: copy; align-self: start; container-type: inline-size; }
+.hero-copy .hero-intro { max-width: 54ch; }
+.hero-copy .hero-interests { max-width: 67ch; margin-top: 10px; }
+.hero-case { margin-top: 14px; font-size: 1rem; font-weight: 600; }
+.hero-case a { color: #82462e; text-decoration: underline; text-underline-offset: .2em; }
+.hero-case a:hover { color: var(--ink); }
 .portfolio-actions {
   display: grid;
-  grid-template-columns: 1.18fr 1fr 1fr;
+  grid-template-columns: 1fr 1.18fr 1fr;
   width: min(100%, 394px);
   gap: 8px;
-  margin-top: 29px;
+  margin-top: 20px;
 }
 .portfolio-actions .button {
   min-width: 0;
@@ -40,11 +53,12 @@
   border-color: var(--ink);
 }
 .portrait-clip {
+  grid-area: portrait;
   position: relative;
   aspect-ratio: 866 / 696;
   overflow: hidden;
   width: 100%;
-  max-width: 665px;
+  max-width: 430px;
   justify-self: end;
   mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent),
               linear-gradient(to bottom, transparent, black 9%, black 88%, transparent);
@@ -183,15 +197,22 @@
 .card-link { display: flex; gap: 16px; justify-content: space-between; border-bottom: 1px solid #84878a; padding-bottom: 8px; font-weight: 600; font-size: 16px; }
 .card-link:hover { color: var(--light-copper); }
 @media (max-width: 900px) {
-  .hero-composition { grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr); gap: 8px; }
+  .hero-heading h1 em { display: block; }
   .feature-slide .stat-pair strong { font-size: 28px; }
   .academic-grid { gap: 32px; }
   .degree { grid-template-columns: 76px minmax(0, 1fr); gap: 14px; }
 }
 @media (max-width: 620px) {
-  .hero-composition { grid-template-columns: 1fr; gap: 1px; padding: 34px 0 4px; }
-  .portfolio-actions { margin-top: 23px; }
-  .portrait-clip { justify-self: center; width: min(94%, 370px); }
+  .hero-composition {
+    grid-template-columns: minmax(0, 1fr) clamp(80px, 29vw, 148px);
+    grid-template-areas: "heading portrait" "copy copy";
+    gap: 16px 10px;
+    padding: 24px 0 22px;
+  }
+  .hero-heading { align-self: center; }
+  .hero-heading h1 { font-size: clamp(2.65rem, 12.8vw, 4.25rem); margin-top: 8px; }
+  .portrait-clip { aspect-ratio: 1; }
+  .portrait-clip img { width: 260%; left: -137%; top: -32%; }
   .hero-location { display: grid; gap: 4px; font-size: 12px; padding: 14px 0; }
   .hero-location > p + p { margin: 0; }
   .selected-heading { gap: 0 14px; padding: 16px 0; flex-wrap: wrap; }
@@ -217,7 +238,7 @@
   .research-card-side { margin: 0 25px; padding: 18px 0 25px; border-left: 0; border-top: 1px solid #535960; }
 }
 @container (max-width: 360px) {
-  .portfolio-actions { grid-template-columns: 1.31fr 1fr 1fr; }
+  .portfolio-actions { grid-template-columns: 1fr 1.25fr 1fr; }
   .portfolio-actions .button { font-size: 15px; padding-inline: 4px; }
 }
 @container (max-width: 308px) {
