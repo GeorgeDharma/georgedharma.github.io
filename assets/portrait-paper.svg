@@ -16,12 +16,12 @@
       0 0 0 0 0
       0 0 -9.5 0 7.6" result="pigment"/>
     <feImage x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="portraitArea"
-      xlink:href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1536 1024' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M1066 271 Q1103 258 1149 282 Q1193 305 1203 348 L1217 377 Q1304 446 1295 582 L1252 625 Q1286 641 1297 672 Q1204 738 1149 752 Q1066 784 800 812 Q809 714 836 663 L851 645 Q813 528 864 442 Q909 362 991 336 Q1010 294 1066 271Z'/%3E%3C/svg%3E"/>
+      xlink:href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='657 172 866 696' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M1066 271 Q1103 258 1149 282 Q1193 305 1203 348 L1217 377 Q1304 446 1295 582 L1252 625 Q1286 641 1297 672 Q1204 738 1149 752 Q1066 784 800 812 Q809 714 836 663 L851 645 Q813 528 864 442 Q909 362 991 336 Q1010 294 1066 271Z'/%3E%3C/svg%3E"/>
     <feComposite in="pigment" in2="portraitArea" operator="in" result="portraitEdges"/>
 
     <!-- Keep the bright shirt and skin at their original color within the figure. -->
     <feImage x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="portraitInterior"
-      xlink:href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1536 1024' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M1014 348 Q1083 310 1173 350 L1190 380 1189 457 1176 502 1188 560 1232 604 1240 652 1220 704 1164 739 1125 755 1093 765 1040 775 1004 733 971 630 973 510 993 454 1004 409Z'/%3E%3C/svg%3E"/>
+      xlink:href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='657 172 866 696' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M1014 348 Q1083 310 1173 350 L1190 380 1189 457 1176 502 1188 560 1232 604 1240 652 1220 704 1164 739 1125 755 1093 765 1040 775 1004 733 971 630 973 510 993 454 1004 409Z'/%3E%3C/svg%3E"/>
     <feComposite in="portraitInterior" in2="portraitEdges" operator="over" result="figure"/>
     <feComposite in="SourceGraphic" in2="figure" operator="in" result="portrait"/>
     <feComposite in="drawing" in2="portraitArea" operator="out" result="surroundingInk"/>

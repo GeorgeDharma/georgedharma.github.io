@@ -41,4 +41,4 @@
 .mini-track { background: #505b63; }
 .mini-track.muted i { background: #a1aeb6; }
 /* Both themes use the same artwork and responsive crop. Only its paper and ink change. */
-.portrait-clip img { filter: url("portrait-paper.svg#charcoal"); }
+.portrait-clip img { filter: url("portrait-paper.svg?v=b1c954593306#charcoal"); }

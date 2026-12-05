@@ -55,7 +55,7 @@
   height: auto;
 }
 
-/* The portrait is framed from the approved illustration, keeping the original artwork. */
+/* The portrait uses the full illustration on desktop and a tighter crop on phones. */
 .hero-composition {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 34%;
@@ -115,12 +115,9 @@
   mask-composite: intersect;
 }
 .portrait-clip img {
-  position: absolute;
-  width: 177.367%;
-  max-width: none;
+  display: block;
+  width: 100%;
   height: auto;
-  left: -75.866%;
-  top: -24.713%;
 }
 .hero-location {
   display: flex;
@@ -262,7 +259,13 @@
   .hero-heading { align-self: center; }
   .hero-heading h1 { font-size: clamp(2.65rem, 12.8vw, 4.25rem); margin-top: 8px; }
   .portrait-clip { aspect-ratio: 1; }
-  .portrait-clip img { width: 260%; left: -137%; top: -32%; }
+  .portrait-clip img {
+    position: absolute;
+    max-width: none;
+    width: 146.59%;
+    left: -25.79%;
+    top: -2.89%;
+  }
   .hero-location { display: grid; gap: 4px; font-size: 12px; padding: 14px 0; }
   .hero-location > p + p { margin: 0; }
   .selected-heading { gap: 0 14px; padding: 16px 0; flex-wrap: wrap; }
